@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-165533-8FF3-ShiftMakesEveryDoublyExponentialPowerOfTwoPrime",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a8bb61693cb3072fe7bc275a3fd23508b829e314f881a7ed1bae3a7916bc0210",
+      "source": {
+        "revision": "bdc46e7b988a9299c8a3cba161181baa2a369a8f",
+        "path": "README.md",
+        "sha256": "82f96fd4e659ee4eb821f5c52040584d220fa787f3b5c2d4f79ce32158c60775",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 111, in the paragraph beginning “There are difficulties in formulating a reasonable conjecture for infinite sequences”, the question asking whether a shift makes every term prime.",
+        "prior_credit": "Paul Erdős posed the question in his 1980 survey. Formal Conjectures records the natural-number formulation. Enrique Barschkis subsequently gave the negative answer in Theorem 3.1 and a Lean formalization. The Erdős Problems index credits ebarschkis and GPT for the result."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a single $n\\in\\mathbb{N}$ such that $n+2^{2^k}$ is prime for every $k\\in\\mathbb{N}$?",
+          "title": "A shift making every doubly exponential power of two prime (Erdős Problem 1209)",
+          "value": "Fix a single shift of the doubly exponential powers of two and ask whether every shifted term is prime."
+        },
+        "zh": {
+          "statement": "是否存在同一个 $n\\in\\mathbb{N}$，使得对每个 $k\\in\\mathbb{N}$，$n+2^{2^k}$ 都是素数？",
+          "title": "使二的双指数幂每项都为素数的平移（埃尔德什问题 1209）",
+          "value": "形式化同一平移量下二的双指数幂的每一项均为素数的存在性问题。"
+        }
+      }
+    }
+  }
 }
